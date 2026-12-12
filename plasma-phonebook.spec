@@ -22,6 +22,8 @@ BuildRequires:	cmake(KF6Kirigami2)
 BuildRequires:	cmake(KF6KirigamiAddons)
 BuildRequires:	cmake(KF6People)
 BuildRequires:	cmake(KF6Contacts)
+BuildRequires:	cmake(KF6Config)
+BuildRequires:	cmake(KF6I18n)
 
 %description
 Phone book application for Plasma Mobile
